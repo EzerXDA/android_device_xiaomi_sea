@@ -30,6 +30,7 @@ namespace_imports = [
 	'device/xiaomi/sea',
 	'hardware/mediatek',
 	'hardware/xiaomi',
+    'hardware/mediatek/libmtkperf_client',
 ]
 
 def lib_fixup_vendor_suffix(lib: str, partition: str, *args, **kwargs):
@@ -124,7 +125,7 @@ blob_fixups: blob_fixups_user_type = {
     ('vendor/lib64/libmtkcam_hal_aidl_common.so'): blob_fixup()
         .replace_needed('android.hardware.camera.common-V2-ndk.so', 'android.hardware.camera.common-V1-ndk.so'),
 
-    ('vendor/lib64/hw/hwcomposer.mt6781.so'): blob_fixup()
+    ('vendor/lib64/hw/hwcomposer.mtk_common.so'): blob_fixup()
         .add_needed('libprocessgroup_shim.so')
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
 

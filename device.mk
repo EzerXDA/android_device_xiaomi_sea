@@ -113,7 +113,11 @@ PRODUCT_SOONG_NAMESPACES += \
     $(DEVICE_PATH) \
     hardware/mediatek \
     hardware/xiaomi \
+    hardware/google/pixel/power-libperfmgr \
+    hardware/google/pixel/pixelstats \
     hardware/google/interfaces \
+    hardware/lineage/interfaces/power-libperfmgr \
+    hardware/mediatek/libaedv \
     hardware/mediatek/wlan/wifi_hal
 
 # Boot animation
