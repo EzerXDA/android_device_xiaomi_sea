@@ -116,6 +116,7 @@ PRODUCT_SOONG_NAMESPACES += \
     hardware/google/pixel/power-libperfmgr \
     hardware/google/pixel/pixelstats \
     hardware/google/interfaces \
+    hardware/lineage/interfaces/light \
     hardware/lineage/interfaces/power-libperfmgr \
     hardware/mediatek/libaedv \
     hardware/mediatek/wlan/wifi_hal
@@ -163,13 +164,10 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     NcmTetheringOverlay
 
+ifneq ($(wildcard packages/apps/Settings/res/values/penguin_strings.xml),)
 PRODUCT_PACKAGES += \
-    LineageApertureOverlayYgorBRxx \
-    LineageDialerYgorBRxx \
-    LineageLauncher3OverlayYgorBRxx \
-    LineageSDKOverlayYgorBRxx \
-    LineageSettingsOverlayYgorBRxx \
-    PowerOffAlarmOverlayYgorBRxx
+    SettingsResPenguinSea
+endif
 
 PRODUCT_COPY_FILES += \
     frameworks/native/data/etc/android.hardware.audio.low_latency.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.audio.low_latency.xml \
