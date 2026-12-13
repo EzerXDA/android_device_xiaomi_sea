@@ -1,0 +1,2 @@
+# DisplayFeature HIDL
+type vendor_hal_displayfeature_hwservice, hwservice_manager_type;

@@ -1,0 +1,2 @@
+binder_use(hal_micharge_default)
+add_service(hal_micharge_default, hal_micharge_service)

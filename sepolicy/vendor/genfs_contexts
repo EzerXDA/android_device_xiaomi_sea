@@ -62,3 +62,7 @@ genfscon sysfs /devices/platform/maxim_ds28e16/power_supply/batt_verify/wakeup u
 genfscon sysfs /devices/platform/mt_charger/power_supply/main/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs "/devices/platform/soc/soc:xiaomi_wifi_gpio/wakeup"                                u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/11019000.i2c9/i2c-9/9-004e/tcpc/type_c_port0 u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/1000d000.pwrap/1000d000.pwrap:mt6358-pmic/mt6358-gauge/power_supply/mtk-gauge u:object_r:sysfs_batteryinfo:s0
+genfscon sysfs /devices/platform/battery-manager/power_supply/battery/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/1b000000.mdp/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/1000d000.pwrap/1000d000.pwrap:mt6358-pmic/mt6358-rtc/rtc/rtc0/alarmtimer.0.auto/wakeup u:object_r:sysfs_wakeup:s0
