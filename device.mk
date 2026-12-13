@@ -235,13 +235,6 @@ $(call soong_config_set_bool,libion,legacy_impl,true)
 TARGET_USES_VULKAN := true
 TARGET_EXCLUDES_AUDIOFX := true
 
-# Context Hub
-PRODUCT_PACKAGES += \
-    android.hardware.contexthub-service.tinysys
-
-PRODUCT_COPY_FILES += \
-    frameworks/native/data/etc/android.hardware.context_hub.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.context_hub.xml
-
 # DRM (Clearkey)
 PRODUCT_PACKAGES += \
     android.hardware.drm-service.clearkey

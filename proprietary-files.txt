@@ -1554,9 +1554,9 @@ vendor/etc/init/android.hardware.cas@1.2-service.rc
 vendor/etc/vintf/manifest/android.hardware.cas@1.2-service.xml
 
 # Context hub
-#vendor/bin/hw/android.hardware.contexthub-service.tinysys
-#vendor/lib64/chre_atoms_log.so
-#vendor/lib64/chremetrics-cpp.so
+vendor/bin/hw/android.hardware.contexthub-service.tinysys
+vendor/lib64/chre_atoms_log.so
+vendor/lib64/chremetrics-cpp.so
 
 # Display
 #y system_ext/lib/vendor.mediatek.hardware.composer_ext-V1-ndk.so
