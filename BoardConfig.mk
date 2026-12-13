@@ -235,5 +235,6 @@ WIFI_HAL_INTERFACE_COMBINATIONS += ,{{{STA}, 1}, {{NAN}, 1}}
 WIFI_HIDL_FEATURE_AWARE := true
 WIFI_HIDL_UNIFIED_SUPPLICANT_SERVICE_RC_ENTRY := true
 
-# Inherit the proprietary files
-include vendor/xiaomi/sea/BoardConfigVendor.mk
+# Do not include vendor/xiaomi/sea/BoardConfigVendor.mk: it appends firmware
+# radio partitions (audio_dsp, preloader_raw, lk, etc.) handled by Lineage's
+# add-radio-file helper, which PenguinOS/AOSPA does not bundle.
