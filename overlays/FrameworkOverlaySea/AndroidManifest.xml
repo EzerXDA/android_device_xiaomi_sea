@@ -8,5 +8,5 @@
           package="android.overlay.sea">
     <overlay android:targetPackage="android"
              android:isStatic="true"
-             android:priority="100" />
+             android:priority="800" />
 </manifest>
