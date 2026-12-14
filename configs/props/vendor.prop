@@ -39,11 +39,9 @@ init.userspace_reboot.is_supported=true
 media.c2.dmabuf.padding=3072
 media.c2.hal.selection=aidl
 persist.adb.nonblocking_ffs=0
-persist.audio.button_jack.profile=volume
-persist.audio.button_jack.switch=0
+# Moved non-vendor properties to system.prop to avoid vendor_init denials
 persist.bluetooth.a2dp_offload.disabled=false
-persist.bluetooth.disableinbandringing=true
-persist.displayfeature.dc_backlight.enable=false
+
 persist.log.tag.APM-KpiMonitor=I
 persist.log.tag.APM-ServiceJ=I
 persist.log.tag.APM-SessionJ=I
@@ -343,7 +341,7 @@ persist.vendor.volte_support=1
 persist.vendor.xfrm_support=1
 ro.audio.monitorRotation=true
 ro.board.api_frozen=true
-ro.boot.perf_state=1
+
 ro.config.vc_call_vol_steps=11
 ro.control_privapp_permissions=enforce
 ro.cp_system_other_odex=1
@@ -363,8 +361,7 @@ ro.lmk.kill_timeout_ms=100
 ro.lmk.psi_complete_stall_ms=700
 ro.lmk.swap_free_low_percentage=20
 ro.logd.kernel=false
-ro.mtk_cam_dualzoom_support=1
-ro.mtk_cam_stereo_camera_support=1
+
 ro.mtk_key_manager_support=1
 ro.netflix.bsp_rev=MTK6785-18758-1
 ro.oem_unlock_supported=1

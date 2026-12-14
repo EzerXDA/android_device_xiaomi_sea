@@ -147,3 +147,11 @@ wifi.direct.interface=p2p0
 wifi.interface=wlan0
 wifi.tethering.interface=ap0
 persist.sys.usb.config=mtp,adb
+
+# Non-vendor props relocated from vendor.prop (vendor_init cannot set them)
+persist.audio.button_jack.profile=volume
+persist.audio.button_jack.switch=0
+persist.bluetooth.disableinbandringing=true
+persist.displayfeature.dc_backlight.enable=false
+ro.mtk_cam_dualzoom_support=1
+ro.mtk_cam_stereo_camera_support=1
