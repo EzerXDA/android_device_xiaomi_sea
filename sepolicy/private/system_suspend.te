@@ -1,2 +1,2 @@
-allow system_suspend sysfs_batteryinfo:file r_file_perms;
+dontaudit system_suspend sysfs_batteryinfo:file r_file_perms;
 dontaudit system_suspend sysfs:file r_file_perms;
