@@ -24,6 +24,7 @@ allow vendor_hal_displayfeature_default persist_data_file:file create_file_perms
 
 allow vendor_hal_displayfeature_xiaomi_default self:process fork;
 hwbinder_use(vendor_hal_displayfeature_xiaomi_default)
+get_prop(vendor_hal_displayfeature_xiaomi_default, hwservicemanager_prop)
 add_hwservice(vendor_hal_displayfeature_xiaomi_default, vendor_hal_displayfeature_hwservice)
 allow vendor_hal_displayfeature_xiaomi_default vendor_hal_displayfeature_hwservice:hwservice_manager find;
 

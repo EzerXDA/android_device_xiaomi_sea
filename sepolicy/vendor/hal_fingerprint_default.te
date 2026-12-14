@@ -25,3 +25,5 @@ rw_dir_file(hal_fingerprint_default, vendor_displayfeature_sysfs)
 allow hal_fingerprint_default vendor_displayfeature_device:chr_file rw_file_perms;
 
 add_hwservice(hal_fingerprint_default, hal_fingerprint_hwservice_xiaomi)
+
+dontaudit hal_fingerprint_default system_prop:file r_file_perms;

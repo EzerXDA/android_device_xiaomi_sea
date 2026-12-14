@@ -1,7 +1,8 @@
 # Silence harmless QTI-only service probes on MediaTek (vendor.perfservice,
 # servicetracker, appLauncherService) and non-blocking framework probes.
-dontaudit { bootanim platform_app system_app surfaceflinger untrusted_app priv_app system_server } default_android_service:service_manager { find add };
+dontaudit { bootanim platform_app system_app surfaceflinger untrusted_app_all priv_app system_server } default_android_service:service_manager { find add };
 dontaudit system_server default_android_hwservice:hwservice_manager find;
-dontaudit priv_app vendor_default_prop:file { open getattr map };
+dontaudit { priv_app system_server } vendor_default_prop:file r_file_perms;
 dontaudit mediaprovider_app radio_service:service_manager find;
 dontaudit traced statsd_atoms_list_file:file r_file_perms;
+dontaudit untrusted_app_all shell_test_data_file:dir search;

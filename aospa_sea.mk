@@ -30,9 +30,6 @@ PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
 # Boot animation resolution
 TARGET_BOOT_ANIMATION_RES := 1080
 
-PRODUCT_PRODUCT_PROPERTIES += \
-    ro.product.marketname=Redmi Note 12S
-
 PRODUCT_BUILD_PROP_OVERRIDES += \
     BuildDesc="missi-user 15 AP3A.240905.015.A2 OS2.0.212.0.VHZMIXM release-keys" \
     BuildFingerprint=Redmi/ocean_global/ocean:15/AP3A.240905.015.A2/OS2.0.212.0.VHZMIXM:user/release-keys \
